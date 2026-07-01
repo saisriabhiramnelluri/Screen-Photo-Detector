@@ -1,0 +1,29 @@
+{
+  "system": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python_version": "3.12.0",
+    "machine": "AMD64",
+    "cpu_count": 16,
+    "ram_gb": 15.7
+  },
+  "latency": {
+    "n_iterations": 20,
+    "n_unique_images": 1,
+    "mean_ms": 684.3176750000111,
+    "median_ms": 683.2613500000662,
+    "std_ms": 16.768966740816314,
+    "min_ms": 659.8127000002023,
+    "max_ms": 720.5116999998609,
+    "p95_ms": 720.0114300000223,
+    "p99_ms": 720.4116459998932
+  },
+  "costs": {
+    "on_device_cost": "$0 (runs locally)",
+    "cloud_vm_hourly_rate": "$0.05/hour",
+    "cloud_cost_per_image": "$0.000010",
+    "cloud_cost_per_1k": "$0.0095",
+    "cloud_cost_per_1m": "$9.50",
+    "throughput_images_per_sec": 1.5
+  }
+}
